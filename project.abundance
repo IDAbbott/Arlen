@@ -35,22 +35,6 @@
       ]
     },
     {
-      "atomType": "Extrude",
-      "x": 0.2607,
-      "y": 0.3809,
-      "uniqueID": "id-288",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "height",
-          "ioValue": 6
-        }
-      ]
-    },
-    {
       "atomType": "Text",
       "x": 0.1475,
       "y": 0.5,
@@ -62,8 +46,8 @@
         },
         {
           "name": "Text",
-          "ioValue": "Arlen",
-          "currentEquation": "Arlen"
+          "ioValue": "Brooke",
+          "currentEquation": "Brooke"
         },
         {
           "name": "Font Family",
@@ -92,8 +76,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.2624,
-      "y": 0.2574,
+      "x": 0.6218,
+      "y": 0.217,
       "uniqueID": "id-298",
       "ioValues": [
         {
@@ -147,22 +131,6 @@
       ]
     },
     {
-      "atomType": "Extrude",
-      "x": 0.3405,
-      "y": 0.5085,
-      "uniqueID": "id-315",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "height",
-          "ioValue": 6
-        }
-      ]
-    },
-    {
       "atomType": "Assembly",
       "x": 0.4657,
       "y": 0.517,
@@ -187,22 +155,6 @@
         {
           "name": "Shape4",
           "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
-    },
-    {
-      "atomType": "Extrude",
-      "x": 0.2453,
-      "y": 0.617,
-      "uniqueID": "id-329",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "height",
-          "ioValue": 6
         }
       ]
     },
@@ -238,22 +190,6 @@
       "ioValues": [
         {
           "name": "diameter",
-          "ioValue": 6
-        }
-      ]
-    },
-    {
-      "atomType": "Extrude",
-      "x": 0.2398,
-      "y": 0.8915,
-      "uniqueID": "id-349",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "height",
           "ioValue": 6
         }
       ]
@@ -403,13 +339,8 @@
   ],
   "allConnectors": [
     {
-      "ap2Name": "geometry",
-      "ap1ID": "id-284",
-      "ap2ID": "id-288"
-    },
-    {
       "ap2Name": "remove",
-      "ap1ID": "id-288",
+      "ap1ID": "id-284",
       "ap2ID": "id-305"
     },
     {
@@ -418,14 +349,14 @@
       "ap2ID": "id-309"
     },
     {
-      "ap2Name": "geometry",
+      "ap2Name": "retain",
       "ap1ID": "id-297",
-      "ap2ID": "id-298"
+      "ap2ID": "id-305"
     },
     {
-      "ap2Name": "retain",
+      "ap2Name": "number or geometry",
       "ap1ID": "id-298",
-      "ap2ID": "id-305"
+      "ap2ID": "id-1"
     },
     {
       "ap2Name": "Shape 1",
@@ -433,29 +364,19 @@
       "ap2ID": "id-319"
     },
     {
-      "ap2Name": "geometry",
-      "ap1ID": "id-309",
-      "ap2ID": "id-315"
-    },
-    {
       "ap2Name": "Shape2",
-      "ap1ID": "id-315",
+      "ap1ID": "id-309",
       "ap2ID": "id-319"
     },
     {
-      "ap2Name": "number or geometry",
+      "ap2Name": "geometry",
       "ap1ID": "id-319",
-      "ap2ID": "id-1"
+      "ap2ID": "id-298"
     },
     {
       "ap2Name": "geometry",
       "ap1ID": "id-319",
       "ap2ID": "id-380"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-329",
-      "ap2ID": "id-333"
     },
     {
       "ap2Name": "retain",
@@ -465,11 +386,6 @@
     {
       "ap2Name": "geometry",
       "ap1ID": "id-346",
-      "ap2ID": "id-349"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-349",
       "ap2ID": "id-353"
     },
     {
@@ -495,7 +411,7 @@
     {
       "ap2Name": "geometry",
       "ap1ID": "id-370",
-      "ap2ID": "id-329"
+      "ap2ID": "id-333"
     },
     {
       "ap2Name": "remove",
