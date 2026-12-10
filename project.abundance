@@ -19,483 +19,26 @@
       ]
     },
     {
-      "atomType": "Rotate",
-      "x": 0.4293924466338259,
-      "y": 0.3551797040169133,
-      "uniqueID": "id-10",
+      "atomType": "Rectangle",
+      "x": 0.1424,
+      "y": 0.4617,
+      "uniqueID": "id-284",
       "ioValues": [
         {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
+          "name": "x length",
+          "ioValue": 200
         },
         {
-          "name": "x-axis degrees",
-          "ioValue": 90
-        },
-        {
-          "name": "y-axis degrees",
-          "ioValue": 0
-        },
-        {
-          "name": "z-axis degrees",
-          "ioValue": 0
-        }
-      ]
-    },
-    {
-      "atomType": "Circle",
-      "x": 0.10591133004926108,
-      "y": 0.678646934460888,
-      "uniqueID": "id-151",
-      "ioValues": [
-        {
-          "name": "diameter",
-          "ioValue": 100
-        }
-      ]
-    },
-    {
-      "atomType": "Move",
-      "x": 0.19950738916256158,
-      "y": 0.46088794926004223,
-      "uniqueID": "id-154",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "xDist",
-          "ioValue": 0
-        },
-        {
-          "name": "yDist",
-          "ioValue": 0,
-          "currentEquation": "0"
-        },
-        {
-          "name": "zDist",
-          "ioValue": 50
-        }
-      ]
-    },
-    {
-      "atomType": "Intersection",
-      "x": 0.6171284634760705,
-      "y": 0.3388235294117647,
-      "uniqueID": "id-16",
-      "ioValues": [
-        {
-          "name": "geometry1",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "geometry2",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
-    },
-    {
-      "atomType": "Move",
-      "x": 0.2059113300492611,
-      "y": 0.678646934460888,
-      "uniqueID": "id-160",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "xDist",
-          "ioValue": 0
-        },
-        {
-          "name": "yDist",
-          "ioValue": 0
-        },
-        {
-          "name": "zDist",
-          "ioValue": 0
-        }
-      ]
-    },
-    {
-      "atomType": "Rotate",
-      "x": 0.30213464696223313,
-      "y": 0.6807610993657505,
-      "uniqueID": "id-171",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "x-axis degrees",
-          "ioValue": 90,
-          "currentEquation": "90"
-        },
-        {
-          "name": "y-axis degrees",
-          "ioValue": 0
-        },
-        {
-          "name": "z-axis degrees",
-          "ioValue": 50
-        }
-      ]
-    },
-    {
-      "atomType": "GitHubMolecule",
-      "x": 0.40558292282430214,
-      "y": 0.6067653276955602,
-      "uniqueID": "id-182",
-      "name": "Sphere",
-      "ioValues": [
-        {
-          "name": "Radius",
-          "ioValue": 100
-        }
-      ],
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-178",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Code",
-          "x": 0.45804540967423496,
-          "y": 0.5090909090909091,
-          "uniqueID": "id-179",
-          "ioValues": [
-            {
-              "name": "radius",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "interpreterVersion": 0,
-          "code": "//Inputs:[radius];\n\n//let shape = replicad.makeSphere(radius)\n\nconst newPlane = new replicad.Plane().pivot(0, 'Y');\n\n return { geometry: [replicad.makeSphere(radius)], tags: [],\n      color: '#A3CE5B',\n      bom:[],\n      plane: newPlane}\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
-        },
-        {
-          "atomType": "Input",
-          "x": 0.0165,
-          "y": 0.1,
-          "uniqueID": "id-180",
-          "name": "Radius",
-          "type": "number"
-        },
-        {
-          "atomType": "Constant",
-          "x": 0.24709302325581398,
-          "y": 0.8575851393188855,
-          "uniqueID": "id-181",
-          "value": 10
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-179",
-          "ap2ID": "id-178"
-        },
-        {
-          "ap2Name": "radius",
-          "ap1ID": "id-180",
-          "ap2ID": "id-179"
-        }
-      ],
-      "parentRepo": {
-        "lastFoundGit": "2026-09-03T20:22:30.902Z",
-        "repoName": "Sphere",
-        "dateCreated": "2024-11-13T19:37:04Z",
-        "likes": 0,
-        "readMe": "https://raw.githubusercontent.com/alzatin/Sphere/master/README.md?sanitize=true",
-        "yyyy": 2025,
-        "topMoleculeID": 1731526624936,
-        "githubMoleculesUsed": [],
-        "html_url": "https://github.com/BarbourSmith/Sphere",
-        "topics": [],
-        "pullRequests": [],
-        "parentRepo": "BarbourSmith/Sphere",
-        "forks": 1,
-        "dateModified": "03/05/2025",
-        "ranking": 2.6,
-        "searchField": "sphere alzatin",
-        "owner": "alzatin",
-        "description": "Creates a sphere from the input radius",
-        "contentURL": "https://raw.githubusercontent.com/alzatin/Sphere/master/project.abundance?sanitize=true",
-        "svgURL": "https://raw.githubusercontent.com/alzatin/Sphere/master/project.svg?sanitize=true",
-        "isLocal": false
-      },
-      "unitsKey": "Inches",
-      "fileTypeVersion": 1,
-      "lastReloadedFromGithubAt": 1788474389685
-    },
-    {
-      "atomType": "GitHubMolecule",
-      "x": 0.4778325123152709,
-      "y": 0.7885835095137421,
-      "uniqueID": "id-197",
-      "name": "Sphere",
-      "ioValues": [
-        {
-          "name": "Radius",
-          "ioValue": 10
-        }
-      ],
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-193",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Code",
-          "x": 0.4642857142857143,
-          "y": 0.41225626740947074,
-          "uniqueID": "id-194",
-          "ioValues": [
-            {
-              "name": "radius",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "interpreterVersion": 0,
-          "code": "//Inputs:[radius];\n\n//let shape = replicad.makeSphere(radius)\n\nconst newPlane = new replicad.Plane().pivot(0, 'Y');\n\n return { geometry: [replicad.makeSphere(radius)], tags: [],\n      color: '#A3CE5B',\n      bom:[],\n      plane: newPlane}\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
-        },
-        {
-          "atomType": "Input",
-          "x": 0.0165,
-          "y": 0.1,
-          "uniqueID": "id-195",
-          "name": "Radius",
-          "type": "number"
-        },
-        {
-          "atomType": "Constant",
-          "x": 0.24709302325581398,
-          "y": 0.8575851393188855,
-          "uniqueID": "id-196",
-          "value": 10
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-194",
-          "ap2ID": "id-193"
-        },
-        {
-          "ap2Name": "radius",
-          "ap1ID": "id-195",
-          "ap2ID": "id-194"
-        }
-      ],
-      "parentRepo": {
-        "lastFoundGit": "2026-09-03T18:23:39.027Z",
-        "privateRepo": false,
-        "repoName": "Sphere",
-        "dateCreated": "2024-12-16T03:57:03Z",
-        "likes": 0,
-        "readMe": "https://raw.githubusercontent.com/BarbourSmith/Sphere/master/README.md?sanitize=true",
-        "yyyy": 2025,
-        "topMoleculeID": 1734321423025,
-        "githubMoleculesUsed": [],
-        "html_url": "https://github.com/BarbourSmith/Sphere",
-        "topics": [],
-        "pullRequests": [],
-        "parentRepo": "alzatin/Sphere",
-        "forks": 0,
-        "dateModified": "739548",
-        "ranking": 1.2,
-        "searchField": "sphere barboursmith creates a sphere ",
-        "owner": "BarbourSmith",
-        "description": "Creates a sphere",
-        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Sphere/master/project.abundance?sanitize=true",
-        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Sphere/master/project.svg?sanitize=true",
-        "isLocal": false
-      },
-      "unitsKey": "Inches",
-      "fileTypeVersion": 1,
-      "lastReloadedFromGithubAt": 1788474468865
-    },
-    {
-      "atomType": "Move",
-      "x": 0.43660789252728804,
-      "y": 0.2329411764705882,
-      "uniqueID": "id-20",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "xDist",
-          "ioValue": 0
-        },
-        {
-          "name": "yDist",
-          "ioValue": 0
-        },
-        {
-          "name": "zDist",
-          "ioValue": 0
-        }
-      ]
-    },
-    {
-      "atomType": "GitHubMolecule",
-      "x": 0.6428571428571428,
-      "y": 0.4460887949260042,
-      "uniqueID": "id-212",
-      "name": "Sphere",
-      "ioValues": [
-        {
-          "name": "Radius",
-          "ioValue": 10
-        }
-      ],
-      "topLevel": false,
-      "allAtoms": [
-        {
-          "atomType": "Output",
-          "x": 0.98,
-          "y": 0.5,
-          "uniqueID": "id-208",
-          "ioValues": [
-            {
-              "name": "number or geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ]
-        },
-        {
-          "atomType": "Code",
-          "x": 0.4642857142857143,
-          "y": 0.41225626740947074,
-          "uniqueID": "id-209",
-          "ioValues": [
-            {
-              "name": "radius",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "interpreterVersion": 0,
-          "code": "//Inputs:[radius];\n\n//let shape = replicad.makeSphere(radius)\n\nconst newPlane = new replicad.Plane().pivot(0, 'Y');\n\n return { geometry: [replicad.makeSphere(radius)], tags: [],\n      color: '#A3CE5B',\n      bom:[],\n      plane: newPlane}\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
-        },
-        {
-          "atomType": "Input",
-          "x": 0.0165,
-          "y": 0.1,
-          "uniqueID": "id-210",
-          "name": "Radius",
-          "type": "number"
-        },
-        {
-          "atomType": "Constant",
-          "x": 0.24709302325581398,
-          "y": 0.8575851393188855,
-          "uniqueID": "id-211",
-          "value": 10
-        }
-      ],
-      "allConnectors": [
-        {
-          "ap2Name": "number or geometry",
-          "ap1ID": "id-209",
-          "ap2ID": "id-208"
-        },
-        {
-          "ap2Name": "radius",
-          "ap1ID": "id-210",
-          "ap2ID": "id-209"
-        }
-      ],
-      "parentRepo": {
-        "lastFoundGit": "2026-09-03T18:23:39.027Z",
-        "privateRepo": false,
-        "repoName": "Sphere",
-        "dateCreated": "2024-12-16T03:57:03Z",
-        "likes": 0,
-        "readMe": "https://raw.githubusercontent.com/BarbourSmith/Sphere/master/README.md?sanitize=true",
-        "yyyy": 2025,
-        "topMoleculeID": 1734321423025,
-        "githubMoleculesUsed": [],
-        "html_url": "https://github.com/BarbourSmith/Sphere",
-        "topics": [],
-        "pullRequests": [],
-        "parentRepo": "alzatin/Sphere",
-        "forks": 0,
-        "dateModified": "739548",
-        "ranking": 1.2,
-        "searchField": "sphere barboursmith creates a sphere ",
-        "owner": "BarbourSmith",
-        "description": "Creates a sphere",
-        "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Sphere/master/project.abundance?sanitize=true",
-        "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Sphere/master/project.svg?sanitize=true",
-        "isLocal": false
-      },
-      "unitsKey": "Inches",
-      "fileTypeVersion": 1,
-      "lastReloadedFromGithubAt": 1788474487123
-    },
-    {
-      "atomType": "Move",
-      "x": 0.5073891625615764,
-      "y": 0.39957716701902746,
-      "uniqueID": "id-26",
-      "ioValues": [
-        {
-          "name": "geometry",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "xDist",
-          "ioValue": 0
-        },
-        {
-          "name": "yDist",
-          "ioValue": 50
-        },
-        {
-          "name": "zDist",
-          "ioValue": 50
-        }
-      ]
-    },
-    {
-      "atomType": "Circle",
-      "x": 0.10673234811165845,
-      "y": 0.26215644820295986,
-      "uniqueID": "id-3",
-      "ioValues": [
-        {
-          "name": "diameter",
-          "ioValue": 100
+          "name": "y length",
+          "ioValue": 40
         }
       ]
     },
     {
       "atomType": "Extrude",
-      "x": 0.3064651553316541,
-      "y": 0.2964705882352941,
-      "uniqueID": "id-6",
+      "x": 0.2424,
+      "y": 0.4617,
+      "uniqueID": "id-288",
       "ioValues": [
         {
           "name": "geometry",
@@ -503,60 +46,45 @@
         },
         {
           "name": "height",
-          "ioValue": 100
+          "ioValue": 6
         }
       ]
+    },
+    {
+      "atomType": "Text",
+      "x": 0.1432,
+      "y": 0.6489,
+      "uniqueID": "id-292",
+      "ioValues": [
+        {
+          "name": "Font Size",
+          "ioValue": 40,
+          "currentEquation": "40"
+        },
+        {
+          "name": "Text",
+          "ioValue": "Arlen",
+          "currentEquation": "Arlen"
+        },
+        {
+          "name": "Font Family",
+          "ioValue": "PACIFICO",
+          "currentEquation": "PACIFICO"
+        }
+      ],
+      "fontFamily": "PACIFICO",
+      "selectedFontIndex": 7
     }
   ],
   "allConnectors": [
     {
       "ap2Name": "geometry",
-      "ap1ID": "id-3",
-      "ap2ID": "id-6"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-3",
-      "ap2ID": "id-154"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-6",
-      "ap2ID": "id-20"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-6",
-      "ap2ID": "id-10"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-10",
-      "ap2ID": "id-26"
-    },
-    {
-      "ap2Name": "geometry1",
-      "ap1ID": "id-20",
-      "ap2ID": "id-16"
-    },
-    {
-      "ap2Name": "geometry2",
-      "ap1ID": "id-26",
-      "ap2ID": "id-16"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-151",
-      "ap2ID": "id-160"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-160",
-      "ap2ID": "id-171"
+      "ap1ID": "id-284",
+      "ap2ID": "id-288"
     },
     {
       "ap2Name": "number or geometry",
-      "ap1ID": "id-182",
+      "ap1ID": "id-288",
       "ap2ID": "id-1"
     }
   ],
