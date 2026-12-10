@@ -399,14 +399,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "MoleculQuart",
-          "currentEquation": "MoleculQuart"
+          "ioValue": "XmasArlen",
+          "currentEquation": "XmasArlen"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "MoleculQuart"
+      "partName": "XmasArlen"
     }
   ],
   "allConnectors": [
