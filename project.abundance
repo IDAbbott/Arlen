@@ -59,8 +59,7 @@
       "ioValues": [
         {
           "name": "Font Size",
-          "ioValue": 40,
-          "currentEquation": "40"
+          "ioValue": 44
         },
         {
           "name": "Text",
@@ -136,12 +135,12 @@
         },
         {
           "name": "xDist",
-          "ioValue": -50
+          "ioValue": -58
         },
         {
           "name": "yDist",
-          "ioValue": 0,
-          "currentEquation": "0"
+          "ioValue": -20,
+          "currentEquation": "-20"
         },
         {
           "name": "zDist",
@@ -186,6 +185,88 @@
         {
           "name": "Shape3",
           "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ]
+    },
+    {
+      "atomType": "RegularPolygon",
+      "x": 0.1492,
+      "y": 0.7745,
+      "uniqueID": "id-325",
+      "ioValues": [
+        {
+          "name": "number of sides",
+          "ioValue": 3,
+          "currentEquation": "3"
+        },
+        {
+          "name": "diameter",
+          "ioValue": 58
+        }
+      ]
+    },
+    {
+      "atomType": "Extrude",
+      "x": 0.2492,
+      "y": 0.7745,
+      "uniqueID": "id-329",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "height",
+          "ioValue": 6
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.325,
+      "y": 0.7702,
+      "uniqueID": "id-333",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 0
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Rotate",
+      "x": 0.3962,
+      "y": 0.7787,
+      "uniqueID": "id-339",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "x-axis degrees",
+          "ioValue": 0
+        },
+        {
+          "name": "y-axis degrees",
+          "ioValue": 0,
+          "currentEquation": "0"
+        },
+        {
+          "name": "z-axis degrees",
+          "ioValue": 330
         }
       ]
     }
@@ -235,6 +316,21 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-319",
       "ap2ID": "id-1"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-325",
+      "ap2ID": "id-329"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-329",
+      "ap2ID": "id-333"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-333",
+      "ap2ID": "id-339"
     }
   ],
   "unitsKey": "MM",
