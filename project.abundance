@@ -359,6 +359,11 @@
       "ap2ID": "id-1"
     },
     {
+      "ap2Name": "geometry",
+      "ap1ID": "id-298",
+      "ap2ID": "id-380"
+    },
+    {
       "ap2Name": "Shape 1",
       "ap1ID": "id-305",
       "ap2ID": "id-319"
@@ -372,11 +377,6 @@
       "ap2Name": "geometry",
       "ap1ID": "id-319",
       "ap2ID": "id-298"
-    },
-    {
-      "ap2Name": "geometry",
-      "ap1ID": "id-319",
-      "ap2ID": "id-380"
     },
     {
       "ap2Name": "retain",
