@@ -4,6 +4,12 @@
 
 ![](/project.png)
 
+## Inputs
+
+- **Input** (number)
+- **Name** (string)
+
+
 
 
  
