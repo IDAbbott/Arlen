@@ -491,8 +491,8 @@
     },
     {
       "atomType": "Extrude",
-      "x": 0.4734,
-      "y": 0.2681,
+      "x": 0.4726,
+      "y": 0.2702,
       "uniqueID": "id-229",
       "ioValues": [
         {
@@ -552,30 +552,6 @@
       "options": []
     },
     {
-      "atomType": "Assembly",
-      "x": 0.4788,
-      "y": 0.4096,
-      "uniqueID": "id-26",
-      "ioValues": [
-        {
-          "name": "makeDisjoint",
-          "ioValue": true
-        },
-        {
-          "name": "Shape 1",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape2",
-          "ioValue": "__GEOMETRY_INPUT__"
-        },
-        {
-          "name": "Shape3",
-          "ioValue": "__GEOMETRY_INPUT__"
-        }
-      ]
-    },
-    {
       "atomType": "Extrude",
       "x": 0.604,
       "y": 0.4628,
@@ -587,7 +563,7 @@
         },
         {
           "name": "height",
-          "ioValue": 5
+          "ioValue": 3
         }
       ]
     },
@@ -877,14 +853,14 @@
         },
         {
           "name": "Part Name",
-          "ioValue": "XmasJayden",
-          "currentEquation": "XmasJayden"
+          "ioValue": "XmasArlen",
+          "currentEquation": "XmasArlen"
         }
       ],
       "type": null,
       "resolution": 96,
       "importIndex": 0,
-      "partName": "XmasJayden"
+      "partName": "XmasArlen"
     },
     {
       "atomType": "Rectangle",
@@ -955,11 +931,6 @@
       "ap2ID": "id-229"
     },
     {
-      "ap2Name": "Shape 1",
-      "ap1ID": "id-11",
-      "ap2ID": "id-26"
-    },
-    {
       "ap2Name": "retain",
       "ap1ID": "id-12",
       "ap2ID": "id-15"
@@ -973,11 +944,6 @@
       "ap2Name": "remove",
       "ap1ID": "id-14",
       "ap2ID": "id-15"
-    },
-    {
-      "ap2Name": "Shape2",
-      "ap1ID": "id-15",
-      "ap2ID": "id-26"
     },
     {
       "ap2Name": "geometry",
